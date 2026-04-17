@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+    "title": "Design user authentication flow",
+    "description": "Create wireframes and API spec for login, signup, and password reset",
+    "status": "open",
+    "assignee": "maria.lopez@company.com",
+    "projectId": "proj-001",
+    "createdAt": "2026-04-10T09:00:00Z"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "title": "Implement GET /tasks endpoint",
+    "description": "Build endpoint with filtering by status and pagination support",
+    "status": "in-progress",
+    "assignee": "diego.ruiz@company.com",
+    "projectId": "proj-001",
+    "createdAt": "2026-04-12T14:30:00Z"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+    "title": "Write API documentation",
+    "description": "Generate OpenAPI spec and create Swagger UI documentation",
+    "status": "open",
+    "assignee": "sofia.torres@company.com",
+    "projectId": "proj-002",
+    "createdAt": "2026-04-14T11:15:00Z"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
+    "title": "Setup CI/CD pipeline",
+    "description": "Configure GitHub Actions for automated testing and deployment",
+    "status": "done",
+    "assignee": "maria.lopez@company.com",
+    "projectId": "proj-002",
+    "createdAt": "2026-04-08T16:45:00Z"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+    "title": "Add error handling middleware",
+    "description": "Implement centralized error handler following RFC 7807 format",
+    "status": "in-progress",
+    "assignee": "diego.ruiz@company.com",
+    "projectId": "proj-001",
+    "createdAt": "2026-04-15T10:20:00Z"
+  }
+]
