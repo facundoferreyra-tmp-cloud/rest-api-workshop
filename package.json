@@ -1,0 +1,18 @@
+{
+  "name": "rest-api-workshop",
+  "version": "1.0.0",
+  "description": "Starter code for REST API Design Workshop",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["rest", "api", "workshop"],
+  "author": "Facundo Ferreyra",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  }
+}
